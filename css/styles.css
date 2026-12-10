@@ -45,7 +45,7 @@ p{margin:0 0 1rem}
 .nav{margin-left:auto}
 .nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
 .nav a{display:inline-block;padding:.5rem 0;text-decoration:none;font-weight:500}
-.nav a:hover{color:var(--primary-deep)}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--primary-deep)}
 .header__actions{display:flex;align-items:center;gap:.5rem}
 .cart-count{display:inline-grid;place-items:center;min-width:1.4rem;height:1.4rem;padding:0 .3rem;border-radius:var(--radius-pill);background:var(--accent);color:var(--paper);font-size:.75rem}
 .menu-toggle{display:none;width:43px;height:43px;border:1px solid var(--border);border-radius:50%;background:var(--white);cursor:pointer;place-items:center}
