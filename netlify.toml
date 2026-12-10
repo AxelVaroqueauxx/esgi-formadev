@@ -1,0 +1,12 @@
+# Configuration Netlify de FormaDev
+# Ce fichier prime sur les réglages saisis dans l'interface Netlify.
+
+[build]
+  # Les tests passent d'abord : si l'un échoue, le build s'arrête et rien n'est mis en ligne.
+  command = "npm test && npm run build"
+  # Dossier publié, produit par npm run build
+  publish = "dist"
+
+[build.environment]
+  # Même version de Node que celle exigée en prérequis du module
+  NODE_VERSION = "20"
