@@ -222,3 +222,7 @@ p{margin:0 0 1rem}
 .form .form-msg{margin:0}
 .form .form-msg.is-error{color:var(--accent)}
 @media (min-width:900px){.contact{grid-template-columns:1fr 1fr;align-items:start}}
+.field .check{display:flex;align-items:center;gap:.5rem;margin-top:.25rem;font-weight:400;font-size:.9rem}
+.check input{width:1.1rem;height:1.1rem;accent-color:var(--ink)}
+.form__alt{margin:0;color:var(--grey);font-size:.9rem}
+.form__alt a:hover{color:var(--primary-deep)}
